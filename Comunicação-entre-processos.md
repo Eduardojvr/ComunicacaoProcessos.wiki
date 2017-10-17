@@ -1,0 +1,1 @@
+<p align="justify">Esse programa tem como objetivo simular a troca de mensagens entre 4 processos, por meio de filas de mensagens e memória compartilhada.</p>
